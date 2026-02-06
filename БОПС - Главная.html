@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>БОПС - Бронебойные Подкалиберные Снаряды</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #fff;
+      min-height: 100vh;
+    }
+    
+    header {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      text-align: center;
+      border-bottom: 3px solid #ff6b6b;
+    }
+    
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+    
+    header p {
+      font-size: 1.1em;
+      color: #ddd;
+    }
+    
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    
+    .intro-section {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      border-left: 5px solid #ff6b6b;
+      animation: fadeIn 0.8s ease-in;
+    }
+    
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .intro-section h2 {
+      color: #ff6b6b;
+      margin-bottom: 15px;
+      font-size: 1.8em;
+    }
+    
+    .intro-section p {
+      line-height: 1.8;
+      font-size: 1.05em;
+      margin-bottom: 15px;
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 30px;
+    }
+    
+    .feature-card {
+      background: rgba(255, 107, 107, 0.2);
+      padding: 20px;
+      border-radius: 10px;
+      border: 2px solid #ff6b6b;
+      transition: all 0.3s ease;
+    }
+    
+    .feature-card:hover {
+      background: rgba(255, 107, 107, 0.3);
+      transform: translateY(-5px);
+    }
+    
+    .feature-card h3 {
+      color: #ff6b6b;
+      margin-bottom: 10px;
+    }
+    
+    .feature-card p {
+      font-size: 0.95em;
+      color: #ddd;
+    }
+    
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 50px;
+      gap: 20px;
+    }
+    
+    .button {
+      flex: 1;
+      padding: 18px 30px;
+      background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 1.1em;
+      font-weight: bold;
+      text-align: center;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+    
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+    }
+    
+    .button.secondary {
+      background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+    }
+    
+    .button.secondary:hover {
+      box-shadow: 0 10px 30px rgba(78, 205, 196, 0.4);
+    }
+    
+    @media (max-width: 768px) {
+      .features {
+        grid-template-columns: 1fr;
+      }
+      
+      header h1 {
+        font-size: 1.8em;
+      }
+      
+      .navigation {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⚔️ БОПС</h1>
+    <p>Бронебойные Подкалиберные Снаряды</p>
+  </header>
+  
+  <div class="container">
+    <div class="intro-section">
+      <h2>Что такое БОПС?</h2>
+      <p>
+        БОПС (Бронебойный Подкалиберный Снаряд) — это высокоэффективный противотанковый снаряд, 
+        предназначенный для поражения бронированных целей. Снаряд представляет собой стержень из 
+        плотного материала (вольфрама или обедненного урана), заключенный в оболочку большего диаметра.
+      </p>
+      <p>
+        Основной принцип действия БОПС основан на кинетической энергии. При выстреле снаряд 
+        развивает очень высокую скорость, что позволяет ему пробивать толстую броню благодаря 
+        концентрации энергии на малой площади.
+      </p>
+    </div>
+    
+    <div class="intro-section">
+      <h2>Основные характеристики</h2>
+      <div class="features">
+        <div class="feature-card">
+          <h3>🚀 Скорость</h3>
+          <p>Начальная скорость: 1500-1700 м/с, обеспечивает высокую пробивную способность</p>
+        </div>
+        <div class="feature-card">
+          <h3>💪 Пробивная способность</h3>
+          <p>Может пробивать броню толщиной более 600 мм на дальностях до 2000 м</p>
+        </div>
+        <div class="feature-card">
+          <h3>🎯 Точность</h3>
+          <p>Высокая баллистическая точность благодаря стабилизации оперением</p>
+        </div>
+        <div class="feature-card">
+          <h3>⚡ Эффективность</h3>
+          <p>Минимальные потери энергии при прохождении через броню</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="navigation">
+      <a href="БОПС - Подробно.html" class="button secondary">Подробнее о БОПС →</a>
+    </div>
+  </div>
+</body>
+</html>

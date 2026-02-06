@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>БОПС - Конструкция и применение</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+      color: #fff;
+      min-height: 100vh;
+    }
+    
+    header {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      text-align: center;
+      border-bottom: 3px solid #4ecdc4;
+    }
+    
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+    
+    header p {
+      font-size: 1.1em;
+      color: #ddd;
+    }
+    
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    
+    .section {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      border-left: 5px solid #4ecdc4;
+      animation: slideInLeft 0.8s ease-in;
+    }
+    
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    
+    .section h2 {
+      color: #4ecdc4;
+      margin-bottom: 20px;
+      font-size: 1.8em;
+    }
+    
+    .section h3 {
+      color: #7fdbca;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      font-size: 1.3em;
+    }
+    
+    .section p {
+      line-height: 1.8;
+      font-size: 1.05em;
+      margin-bottom: 15px;
+    }
+    
+    .section ul {
+      margin-left: 30px;
+      margin-bottom: 15px;
+    }
+    
+    .section li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+    
+    .diagram {
+      background: rgba(78, 205, 196, 0.1);
+      padding: 20px;
+      border-radius: 10px;
+      margin: 20px 0;
+      border: 2px dashed #4ecdc4;
+      font-family: monospace;
+      text-align: center;
+    }
+    
+    .image-container {
+      margin: 30px 0;
+      text-align: center;
+    }
+    
+    .image-container img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(78, 205, 196, 0.3);
+      border: 2px solid #4ecdc4;
+      transition: transform 0.3s ease;
+    }
+    
+    .image-container img:hover {
+      transform: scale(1.05);
+    }
+    
+    .image-caption {
+      color: #7fdbca;
+      font-size: 0.95em;
+      margin-top: 10px;
+      font-style: italic;
+    }
+    
+    .comparison {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 20px 0;
+    }
+    
+    .comp-card {
+      background: rgba(78, 205, 196, 0.2);
+      padding: 20px;
+      border-radius: 10px;
+      border: 2px solid #4ecdc4;
+    }
+    
+    .comp-card h4 {
+      color: #4ecdc4;
+      margin-bottom: 10px;
+    }
+    
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 50px;
+      gap: 20px;
+    }
+    
+    .button {
+      flex: 1;
+      padding: 18px 30px;
+      background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 1.1em;
+      font-weight: bold;
+      text-align: center;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+    
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(78, 205, 196, 0.4);
+    }
+    
+    .button.primary {
+      background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    }
+    
+    .button.primary:hover {
+      box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+    }
+    
+    @media (max-width: 768px) {
+      .comparison {
+        grid-template-columns: 1fr;
+      }
+      
+      header h1 {
+        font-size: 1.8em;
+      }
+      
+      .navigation {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🔬 БОПС - Подробный анализ</h1>
+    <p>Конструкция, принцип действия и применение</p>
+  </header>
+  
+  <div class="container">
+    <div class="section">
+      <h2>Конструкция БОПС</h2>
+      <p>
+        Снаряд БОПС состоит из нескольких основных компонентов:
+      </p>
+      <ol>
+        <li><strong>Сердечник:</strong> Стержень из вольфрама или обедненного урана - основной элемент, обеспечивающий пробивную способность</li>
+        <li><strong>Оболочка:</strong> Стальная оболочка большего диаметра, которая отделяется при выстреле</li>
+        <li><strong>Стабилизатор:</strong> Оперение для стабилизации полета в воздухе</li>
+        <li><strong>Капсула:</strong> Защитная оболочка сердечника от деформации</li>
+      </ol>
+      
+      <div class="diagram">
+        Схема БОПС:<br>
+         ───────────────────────────── <br>
+          Оперение (стабилизатор)      <br>
+         ───────────────────────────── <br>
+          Оболочка (сталь)             <br>
+         ───────────────────────────── <br>
+          Сердечник (вольфрам/уран)    <br>
+         ───────────────────────────── 
+      </div>
+    </div>
+    
+    <div class="section">
+      <h2>Принцип действия</h2>
+      <h3>Кинетическая энергия</h3>
+      <p>
+        БОПС использует принцип кинетической энергии для пробивания брони. 
+        При выстреле снаряд развивает огромную скорость (1500-1700 м/с), 
+        что создает концентрированное давление на малую площадь контакта.
+      </p>
+      
+      <h3>Процесс пробивания</h3>
+      <ul>
+        <li>Снаряд попадает в броню с огромной скоростью</li>
+        <li>Оболочка отделяется, сердечник продолжает движение</li>
+        <li>Плотный сердечник пробивает броню благодаря концентрации энергии</li>
+        <li>Материал брони вытесняется и разрушается</li>
+        <li>Сердечник проходит через броню, поражая внутренние системы</li>
+      </ul>
+    </div>
+    
+    <div class="section">
+      <h2>Применение и преимущества</h2>
+      
+      <div class="image-container">
+        <img src="https://i3.guns.ru/forums/icons/forum_pictures/000411/411091.jpg" alt="БОПС снаряд">
+        <p class="image-caption">Бронебойный подкалиберный снаряд БОПС в разрезе</p>
+      </div>
+      
+      <h3>Где используется:</h3>
+      <ul>
+        <li>Танковые орудия (основной вид боеприпаса)</li>
+        <li>Противотанковые пушки</li>
+        <li>Боевые вертолеты</li>
+        <li>Бронированные машины поддержки</li>
+      </ul>
+      
+      <h3>Преимущества БОПС:</h3>
+      <div class="comparison">
+        <div class="comp-card">
+          <h4>✅ Высокая эффективность</h4>
+          <p>Пробивает современную броню на больших дальностях</p>
+        </div>
+        <div class="comp-card">
+          <h4>✅ Точность</h4>
+          <p>Стабильная траектория благодаря оперению</p>
+        </div>
+        <div class="comp-card">
+          <h4>✅ Скорость</h4>
+          <p>Минимальное время полета до цели</p>
+        </div>
+        <div class="comp-card">
+          <h4>✅ Надежность</h4>
+          <p>Простая конструкция, высокая надежность</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="section">
+      <h2>Примеры использования</h2>
+      <p>
+        БОПС широко применяется в вооруженных силах различных стран. 
+        Снаряды этого типа используются в танках Т-72, Т-80, Т-90, 
+        Leopard 2, Abrams и многих других боевых машинах.
+      </p>
+      <p>
+        Постоянное совершенствование конструкции БОПС позволяет 
+        поддерживать их эффективность против развивающихся систем брони.
+      </p>
+    </div>
+    
+    <div class="navigation">
+      <a href="БОПС - Главная.html" class="button primary">← Вернуться на главную</a>
+    </div>
+  </div>
+</body>
+</html>
